@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+google-generativeai
+selenium
+webdriver-manager
+streamlit
+pandas
+requests
+faker
+fpdf
+networkx
+matplotlib
+aiohttp
